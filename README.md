@@ -2,7 +2,7 @@
 
 **Desenvolvedor Backend Sênior · PHP/Laravel e Node.js · Sistemas Distribuídos de Alta Escala**
 
-20 anos construindo e escalando sistemas críticos. Nos últimos anos, atuei em plataformas de envio em massa processando dezenas de milhões de operações por dia, com arquitetura orientada a eventos, observabilidade estruturada do zero e otimização pesada de banco de dados.
+15+ anos construindo e escalando sistemas críticos. Nos últimos anos, atuei em plataformas de envio em massa processando dezenas de milhões de operações por dia, com arquitetura orientada a eventos, observabilidade estruturada do zero e otimização pesada de banco de dados.
 
 📍 Minas Gerais, Brasil · [LinkedIn](https://www.linkedin.com/in/lucaswdeveloper/) · lucasw.developer@gmail.com
 
